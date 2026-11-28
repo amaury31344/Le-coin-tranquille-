@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administration · Le coin tranquille</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cloud.js" defer></script>
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="/"><span class="brand-icon" aria-hidden="true">✳</span><span>le coin <strong>tranquille.</strong></span></a>
+    <a class="text-link" href="/">Retour au site ↗</a>
+  </header>
+  <main class="admin-page">
+    <p class="eyebrow">ESPACE PRIVÉ · MODÉRATION</p>
+    <h1>Prendre soin <em>des échanges.</em></h1>
+    <p>Les messages attendent ta validation avant d’être visibles. Ne publie pas de noms d’élèves ni de contenus inappropriés.</p>
+    <p class="soap-alert">Ne publie pas de données personnelles. Déconnecte-toi après la modération.</p>
+    <form class="report-card admin-login" id="admin-login">
+      <h3>Connexion administrateur</h3>
+      <label for="username">Identifiant</label>
+      <input id="username" name="username" autocomplete="username" required>
+      <div id="admin-email-field" hidden>
+        <label for="admin-email">Adresse e-mail du compte</label>
+        <input id="admin-email" name="email" type="email" autocomplete="email">
+      </div>
+      <label for="password">Mot de passe</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <button class="button button-dark form-button" type="submit">Se connecter</button>
+    </form>
+    <div id="admin-panel" hidden>
+      <div class="admin-toolbar"><strong id="admin-name"></strong><button class="copy-button" type="button" id="admin-refresh">Actualiser</button><button class="copy-button" type="button" id="admin-logout">Déconnexion</button></div>
+      <div id="admin-list" class="report-list"></div>
+    </div>
+    <p id="admin-status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
+
+</html>
