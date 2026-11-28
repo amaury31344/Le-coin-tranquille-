@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c38">
+  <meta name="description" content="Un petit guide pour prendre soin des toilettes du collège et signaler un problème.">
+  <title>Le coin tranquille · Saint-Joseph</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cloud.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="header">
+    <a class="brand" href="#accueil" aria-label="Le coin tranquille, accueil">
+      <span class="brand-icon" aria-hidden="true">✳</span>
+      <span>le coin <strong>tranquille.</strong></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <a href="#bons-gestes">Les bons gestes</a>
+      <a href="#signaler">Un problème ?</a>
+      <a class="nav-button" href="#signaler">Préparer un message <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> COLLÈGE SAINT-JOSEPH · LILLE</p>
+        <h1>Un petit coin,<br><em>un grand respect.</em></h1>
+        <p class="lead">Des toilettes propres, tranquilles et agréables : ça commence par de petits gestes, ensemble.</p>
+        <div class="soap-alert"><strong>Du savon, s’il vous plaît.</strong><br>Un manque de savon dans les toilettes a été signalé. Demandons qu’il soit mis à disposition pour pouvoir se laver les mains.</div>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#bons-gestes">Découvrir les bons gestes <span aria-hidden="true">↘</span></a>
+          <a class="text-link" href="#signaler">Signaler un souci <span aria-hidden="true">↗</span></a>
+          <button type="button" class="button share-button" id="share-site">Partager le site <span aria-hidden="true">↗</span></button>
+        </div>
+        <p id="share-status" class="share-status" role="status" aria-live="polite"></p>
+        <div id="share-fallback" class="share-fallback" hidden>
+          <label for="share-link">Lien du site à copier</label>
+          <input id="share-link" type="text" readonly>
+        </div>
+        <div class="hero-note"><span class="note-icon" aria-hidden="true">✦</span><p>Un espace partagé.<br><strong>On en prend soin ensemble.</strong></p></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-label"><span>LE PETIT RAPPEL</span><span>01 / 03</span></div>
+        <div class="art-arch">
+          <svg viewBox="0 0 300 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M75 199c-12-19-19-40-19-64 0-58 43-97 94-97s94 39 94 97c0 24-7 45-19 64" stroke="#1D4B43" stroke-width="3"/>
+            <rect x="96" y="75" width="108" height="120" rx="50" fill="#E8F0D8" stroke="#1D4B43" stroke-width="4"/>
+            <path d="M104 165c8-6 23-10 46-10s38 4 46 10" stroke="#1D4B43" stroke-width="3"/>
+            <path d="M118 195v24c0 14 14 25 32 25s32-11 32-25v-24" fill="#F8FAED" stroke="#1D4B43" stroke-width="4"/>
+            <path d="M134 113h1m30 0h1" stroke="#1D4B43" stroke-width="7" stroke-linecap="round"/>
+            <path d="M139 132c6 6 16 6 22 0" stroke="#1D4B43" stroke-width="3" stroke-linecap="round"/>
+            <path d="M54 68l4 10 10 4-10 4-4 10-4-10-10-4 10-4 4-10Zm193 50 3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8Z" fill="#E8AB61"/>
+            <path d="M80 247h140" stroke="#1D4B43" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="art-bottom"><strong>Merci de laisser cet endroit<br>aussi sympa que tu l’as trouvé.</strong><span>✳</span></div>
+        <div class="sticker">petits gestes<br><strong>grand effet !</strong></div>
+      </div>
+    </section>
+
+    <section class="school-section" aria-labelledby="school-heading">
+      <div>
+        <p class="eyebrow">LE COLLÈGE</p>
+        <h2 id="school-heading">Un lieu qui <em>nous concerne.</em></h2>
+        <p>Clique pour rechercher l’établissement sur Google Maps ; le lien ne localise pas les toilettes à l’intérieur.</p>
+        <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Coll%C3%A8ge+Saint-Joseph+6+rue+Joris+Karl+Huysmans+Lille" target="_blank" rel="noopener noreferrer">Rechercher sur Google Maps ↗</a>
+      </div>
+      <a class="school-photo" href="https://www.google.com/maps/search/?api=1&amp;query=Coll%C3%A8ge+Saint-Joseph+6+rue+Joris+Karl+Huysmans+Lille" target="_blank" rel="noopener noreferrer" aria-label="Rechercher le collège Saint-Joseph sur Google Maps, nouvel onglet">
+        <img id="school-image" src="college.jpg" alt="Façade du collège Saint-Joseph" loading="lazy" width="1400" height="934">
+        <span>Voir sur Google Maps ↗</span>
+      </a>
+    </section>
+
+    <div class="ticker" aria-label="Propreté, respect, tranquillité">
+      <span>PROPRETÉ <i>✳</i> RESPECT <i>✳</i> TRANQUILLITÉ <i>✳</i> ENSEMBLE <i>✳</i></span>
+      <span aria-hidden="true">PROPRETÉ <i>✳</i> RESPECT <i>✳</i> TRANQUILLITÉ <i>✳</i> ENSEMBLE <i>✳</i></span>
+    </div>
+
+    <section class="section gestures" id="bons-gestes">
+      <div class="section-heading">
+        <div><p class="eyebrow">LE GUIDE DU BON COIN</p><h2>Trois gestes.<br><em>Et tout change.</em></h2></div>
+        <p>Pas besoin d’en faire des tonnes. Juste penser à la personne qui passera après toi.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><span class="card-number">01 / PROPRETÉ</span><span class="card-icon" aria-hidden="true">✧</span><h3>On laisse propre.</h3><p>Tire la chasse et utilise la poubelle. Si quelque chose ne fonctionne pas, préviens un adulte.</p></article>
+        <article class="card"><span class="card-number">02 / HYGIÈNE</span><span class="card-icon" aria-hidden="true">✺</span><h3>On se lave les mains.</h3><p>L’eau et le savon sont importants. S’il n’y a pas de savon, préviens la vie scolaire ou un adulte.</p></article>
+        <article class="card"><span class="card-number">03 / RESPECT</span><span class="card-icon" aria-hidden="true">♡</span><h3>On respecte chacun.</h3><p>On laisse de l’intimité aux autres. Pas de photos ni de vidéos dans les toilettes.</p></article>
+      </div>
+    </section>
+
+    <section class="report-section" id="signaler">
+      <div class="report-copy">
+        <p class="eyebrow">ON PEUT TOUJOURS AMÉLIORER</p>
+        <h2>Un souci ?<br><em>Parlons-en.</em></h2>
+        <p>Un manque de savon, une porte cassée ou un autre problème ? Envoie un message. Il sera relu par un administrateur avant d’être affiché ici.</p>
+        <div class="privacy"><span aria-hidden="true">✳</span><p><strong>Ta vie privée compte.</strong><br>N’indique pas de nom d’élève et n’ajoute pas de photo.</p></div>
+      </div>
+      <form class="report-card" id="report-form">
+        <p class="form-step">PETIT MESSAGE · À COMPLÉTER</p>
+        <h3>Que se passe-t-il ?</h3>
+        <label for="issue">Choisis un sujet</label>
+        <select id="issue" required>
+          <option value="">Sélectionner un problème</option>
+          <option selected>Manque de savon</option>
+          <option>Manque de papier</option>
+          <option>Propreté</option>
+          <option>Porte ou verrou abîmé</option>
+          <option>Fuite ou équipement en panne</option>
+          <option>Autre problème</option>
+        </select>
+        <label for="detail">Une précision <span>(facultatif)</span></label>
+        <textarea id="detail" rows="3" maxlength="250" placeholder="Par exemple : le lavabo ne fonctionne pas."></textarea>
+        <button class="button button-dark form-button" type="submit">Envoyer mon message <span aria-hidden="true">↗</span></button>
+        <p class="form-footnote">Sans compte ni nom demandé. Les administrateurs liront ton message ; n’écris aucune information personnelle. L’anonymat technique n’est pas garanti.</p>
+        <p id="report-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="section public-reports" aria-labelledby="public-heading">
+      <p class="eyebrow">LES MESSAGES VALIDÉS</p>
+      <h2 id="public-heading">Vos <em>remarques.</em></h2>
+      <p>Les messages n’apparaissent ici qu’après vérification par un administrateur.</p>
+      <button class="copy-button" type="button" id="refresh-reports">Actualiser les messages</button>
+      <p id="public-status" role="status" aria-live="polite"></p>
+      <div id="public-list" class="report-list"></div>
+    </section>
+
+    <section class="closing"><span aria-hidden="true">✳</span><p>Un lieu partagé, <em>c’est l’affaire de tous.</em></p><a href="#accueil">Retour en haut ↑</a></section>
+  </main>
+  <footer>
+    <div class="footer-brand">le coin <strong>tranquille.</strong></div>
+    <p>Une initiative indépendante pour le collège Saint-Joseph à Lille.<br>Site non officiel, sans affiliation revendiquée à l’établissement.</p>
+    <p><a href="admin.html">Espace administrateur</a><br>Les messages sont relus avant publication.</p>
+  </footer>
+</body>
+ </html>
+</html>
