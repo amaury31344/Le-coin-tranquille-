@@ -88,4 +88,3 @@ document.querySelector("#admin-logout").addEventListener("click", async () => {
   catch (error) { adminStatus.textContent = error.message; }
 });
 session().catch(() => { adminStatus.textContent = "Serveur indisponible : configure d’abord l’aperçu local."; });
-session().catch(() => { adminStatus.textContent = "Serveur indisponible : configure d’abord l’aperçu local."; });
